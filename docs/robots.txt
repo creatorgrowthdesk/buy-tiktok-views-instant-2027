@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatorgrowthdesk.github.io/buy-tiktok-views-instant-2027/sitemap.xml
